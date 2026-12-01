@@ -119,7 +119,7 @@ Source: [`results/ablation.csv`](results/ablation.csv)
 | Components macro-F1 | 0.763 | n/a |
 | Arrows macro-F1 | 0.172 | n/a |
 | Avg runtime per diagram | 15.37 s | **2.20 s** |
-| Cost per diagram | **$0.0000** | $0.0532 |
+| Cost per diagram | **$0.0000** | $0.0177 |
 
 > **The Claude Vision column was never measured.** The benchmark run had no `ANTHROPIC_API_KEY`, so that column is a literature-based **projection**, and `results/frontier_comparison.csv` labels it `(PROJECTION)` in the header. The harness at `benchmark_claude_vision.py` is live-ready and will replace it with real numbers when re-run with credentials. A live run would score Claude on the redrawn 2026-10-05 renders while the Day-1 column stays on the original ones, so the two columns would not be like-for-like.
 >
