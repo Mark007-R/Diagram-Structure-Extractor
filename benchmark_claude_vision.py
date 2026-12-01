@@ -52,11 +52,11 @@ DIAGRAMS_DIR = os.path.join(EVAL_DIR, "diagrams_15")
 GROUND_TRUTH_PATH = os.path.join(EVAL_DIR, "ground_truth.json")
 RESULTS_DIR = os.path.join(ROOT, "results")
 
-# Pricing (Anthropic public list, May 2026): Opus 4.6 = $15/M input, $75/M output.
+# Pricing (Anthropic public list): Opus 4.6 = $5/M input, $25/M output.
 # Vision input tokens approximated at ~1500 per 1024x768 image (the official
 # image-token formula is ceil(w*h/750)). We use a flat 1800 to be conservative.
-USD_PER_M_INPUT = 15.0
-USD_PER_M_OUTPUT = 75.0
+USD_PER_M_INPUT = 5.0
+USD_PER_M_OUTPUT = 25.0
 PROJECTED_INPUT_TOKENS = 1800  # per image
 PROJECTED_OUTPUT_TOKENS = 350  # for a 4-6 component diagram JSON
 
